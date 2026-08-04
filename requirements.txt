@@ -1,0 +1,25 @@
+# Web Framework & Interface
+streamlit>=1.30.0
+
+# LangChain & Multi-Agent Frameworks
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-groq>=0.1.0
+langchain-huggingface>=0.0.1
+langgraph>=0.1.0
+
+# Vector Database & Retrieval
+faiss-cpu>=1.8.0
+sentence-transformers>=2.6.0
+
+# Document Loaders & Processing
+pypdf>=4.0.0
+
+# External Tools & APIs
+arxiv>=2.1.0
+tavily-python>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
